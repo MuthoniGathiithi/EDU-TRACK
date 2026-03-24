@@ -1,0 +1,210 @@
+.page { min-height: 100vh; background: var(--cream); }
+
+/* Header */
+.reportHeader {
+  background: linear-gradient(135deg, var(--navy) 0%, var(--navy2) 100%);
+  color: #fff;
+  padding: 48px 24px 40px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.reportHeader::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 60% 30%, rgba(240,165,0,.15) 0%, transparent 60%);
+}
+.rhInner { position: relative; }
+.rhSchool {
+  font-size: 12px;
+  opacity: .55;
+  text-transform: uppercase;
+  letter-spacing: .12em;
+  margin-bottom: 8px;
+}
+.rhTitle {
+  font-family: 'Lora', serif;
+  font-size: clamp(24px, 4vw, 36px);
+  margin-bottom: 6px;
+}
+.rhSub { font-size: 16px; opacity: .75; margin-bottom: 6px; }
+.rhDate { font-size: 13px; opacity: .55; }
+
+/* Body */
+.body { max-width: 680px; margin: 0 auto; padding: 32px 20px 64px; }
+
+/* Student card */
+.studentCard {
+  background: var(--white);
+  border-radius: var(--r);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+  margin-bottom: 22px;
+}
+.scTop {
+  background: var(--navy);
+  color: #fff;
+  padding: 22px 24px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.scAvatar {
+  width: 52px;
+  height: 52px;
+  background: var(--gold);
+  color: var(--navy);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+.scName { font-family: 'Lora', serif; font-size: 20px; }
+.scAdm  { font-size: 12px; opacity: .6; margin-top: 2px; }
+
+.scStats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: var(--border);
+  border-bottom: 1px solid var(--border);
+}
+.scStat {
+  background: var(--white);
+  padding: 16px;
+  text-align: center;
+}
+.scStatLbl { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin-bottom: 4px; }
+.scStatVal { font-family: 'Lora', serif; font-size: 22px; color: var(--navy); }
+
+.val-green  { color: var(--green) !important; }
+.val-navy   { color: var(--navy) !important; }
+.val-gold   { color: var(--gold-dk) !important; }
+.val-red    { color: var(--red) !important; }
+.val-muted  { color: var(--muted) !important; }
+
+.scRemarks {
+  padding: 18px 22px;
+  background: var(--gold-lt);
+  border-top: 1px solid rgba(240,165,0,.2);
+}
+.scRemarksLabel { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; color: var(--gold-dk); margin-bottom: 6px; }
+.scRemarks p { font-size: 14.5px; line-height: 1.6; color: var(--ink); font-style: italic; }
+
+/* Sections */
+.section {
+  background: var(--white);
+  border-radius: var(--r);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  padding: 22px 24px;
+  margin-bottom: 16px;
+}
+.sectionTitle {
+  font-weight: 700;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  color: var(--muted);
+  margin-bottom: 16px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+}
+
+.detailGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+@media (max-width: 480px) { .detailGrid { grid-template-columns: 1fr; } }
+
+.field { }
+.fieldHighlight {
+  background: var(--gold-lt);
+  border: 1px solid rgba(240,165,0,.25);
+  border-radius: var(--rs);
+  padding: 10px 14px;
+}
+.fieldLabel { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; color: var(--muted); margin-bottom: 4px; }
+.fieldValue { font-size: 15px; font-weight: 600; color: var(--ink); }
+
+.prose { font-size: 14.5px; line-height: 1.75; color: var(--ink); }
+
+.remarksBox {
+  background: var(--sky);
+  border-left: 4px solid var(--navy);
+  border-radius: 0 var(--rs) var(--rs) 0;
+  padding: 14px 18px;
+  font-size: 14.5px;
+  line-height: 1.65;
+  font-style: italic;
+  color: var(--ink);
+}
+
+/* Signature block */
+.sigBlock {
+  background: var(--white);
+  border-radius: var(--r);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  padding: 20px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 24px;
+}
+.sigLabel { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; color: var(--muted); margin-bottom: 4px; }
+.sigName  { font-family: 'Lora', serif; font-size: 18px; color: var(--navy); }
+.sigBrand { font-family: 'Lora', serif; font-size: 18px; color: var(--navy); }
+.sigRight { text-align: right; }
+
+/* Print */
+.printWrap { text-align: center; margin-top: 28px; }
+.printBtn {
+  background: transparent;
+  border: 1.5px solid var(--border);
+  border-radius: 50px;
+  padding: 10px 24px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--muted);
+  cursor: pointer;
+  transition: all .2s;
+}
+.printBtn:hover { border-color: var(--navy); color: var(--navy); background: var(--sky); }
+
+/* Not found */
+.notFound {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px 20px;
+}
+.nfIcon { font-size: 56px; margin-bottom: 16px; }
+.notFound h2 { margin-bottom: 8px; }
+.notFound p  { color: var(--muted); }
+
+.loading {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.spinner {
+  width: 32px; height: 32px;
+  border: 3px solid var(--border);
+  border-top-color: var(--gold);
+  border-radius: 50%;
+  animation: spin .7s linear infinite;
+}
+
+@media print {
+  .printWrap { display: none; }
+  .page { background: #fff; }
+  .section, .studentCard { box-shadow: none; border: 1px solid #ddd; }
+}

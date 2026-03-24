@@ -1,0 +1,96 @@
+.banner {
+  background: linear-gradient(135deg, var(--navy) 0%, var(--navy2) 100%);
+  color: #fff;
+  padding: 40px 32px 36px;
+}
+.bannerInner { max-width: 900px; margin: 0 auto; }
+.bannerTag {
+  display: inline-block;
+  background: rgba(240,165,0,.2);
+  color: var(--gold);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  padding: 4px 12px;
+  border-radius: 50px;
+  margin-bottom: 12px;
+  border: 1px solid rgba(240,165,0,.3);
+}
+.bannerTitle { font-size: clamp(20px, 3vw, 30px); margin-bottom: 12px; color: #fff; }
+.bannerMeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  font-size: 13.5px;
+  opacity: .75;
+}
+
+.container { max-width: 900px; margin: 0 auto; padding: 36px 20px 60px; }
+
+.bulkRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.bulkInfo { font-size: 14px; color: var(--muted); }
+.bulkInfo strong { color: var(--navy); font-size: 20px; margin-right: 4px; }
+
+/* Link row */
+.linkRow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border);
+  flex-wrap: wrap;
+}
+.linkRow:last-child { border-bottom: none; }
+
+.linkNum {
+  width: 28px;
+  height: 28px;
+  background: var(--sky);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--navy);
+  flex-shrink: 0;
+}
+.linkStudent { min-width: 130px; }
+.linkName { font-weight: 700; font-size: 14.5px; color: var(--navy); }
+.linkAdm  { font-size: 11.5px; color: var(--muted); margin-top: 2px; }
+
+.linkMeta { display: flex; gap: 6px; flex-wrap: wrap; flex: 1; }
+.chip {
+  background: var(--sky);
+  border-radius: 50px;
+  padding: 2px 9px;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--navy);
+}
+
+.linkUrl {
+  flex: 2;
+  font-size: 11.5px;
+  color: var(--muted);
+  font-family: monospace;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 240px;
+}
+
+.linkActions { display: flex; gap: 7px; flex-shrink: 0; }
+
+@media (max-width: 700px) {
+  .banner { padding: 28px 20px; }
+  .linkUrl { display: none; }
+  .linkMeta { display: none; }
+}
